@@ -30,7 +30,7 @@ submission on #812 and no December 2026 Zenodo/preprint claim
 specifically for #812. OEIS A059442 b-file/Links checked 2026-12-25.
 Novelty search-based, not a priority proof.
 
-**Repository.** (URL added on publication)
+**Repository.** https://github.com/davidbp87-droid/erdos-812-ramsey-gap-windows (commit dcf2ac4)
 
 Signed: David Balsa <davidbp87@gmail.com>
 AI disclosure: Muse Spark 1.3 assisted with the mathematics, code,
