@@ -1,0 +1,20 @@
+w2 {1: 5, 2: 8, 3: 13, 4: 17, 5: 22, 6: 27, 7: 35, 8: 39, 9: 46, 10: 52, 11: 60, 12: 66, 13: 73}
+w2_claim(unrefereed input) {17: 108, 18: 111}
+w3 {1: 17, 2: 24, 3: 35, 4: 48, 5: 58, 6: 72, 7: 91, 8: 101, 9: 127, 10: 138, 11: 147, 12: 158}
+PASS w2 values
+PASS w3 values
+PASS w2 claim values
+PASS w2 does not beat 2-gap BEFS sum in range n=2..13 (honest comparison)
+PASS w3 beats 3-gap BEFS sum for n=7..12
+q4 in (Fraction(43, 18), Fraction(23, 9)) q5 in (Fraction(51, 23), Fraction(160, 43)) Delta5 in (56, 117)
+PASS q4 enclosure
+PASS q5 enclosure
+PASS Delta5 enclosure
+PASS every 2-colouring of K6 has monochromatic triangle
+PASS C5 red colouring of K5 has no monochromatic triangle
+PASS Paley-17 no monochromatic K4 (R(4)>=18)
+PASS blue join: (3,6)-good on 13 vertices, r(3,6)>=14
+PASS negative: tampered r(3,15)=75 would change w2[13]
+PASS negative: wrong index r(3,n+1)-1 differs
+PASS negative: wrong Paley residue set asymmetric
+ALL PASS
