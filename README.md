@@ -1,5 +1,8 @@
 # Erdős Problem #812 — explicit finite window bounds for Ramsey gaps
 
+> **Correction / citation update (2026-12-26).** Corrections (submission gp38w9): n=1 lies outside the range of the lemma (the numbers themselves are correct), and R(6)≤160 comes from Table Ib (not Tables Ia/Ib (R(6)≤160 is from Table Ib; see correction above)). Wording below is corrected accordingly; the n=1 row must not be presented as covered by the lemma. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 **Result class: finite partial result only (explicit table). Problem
 #812 remains open. No complete solution, no prize.**
 
@@ -21,7 +24,7 @@ R(n+h)-R(n)\ \ge\ r(h+1,n+h)-1\qquad(n\ge2,\ h\ge1),
 
 together with the off-diagonal lower bounds in Radziszowski's
 *Small Ramsey Numbers*, Dynamic Survey DS1 revision 18
-(24 April 2026), Table Ia, we obtain the following explicit finite
+(24 April 2026), Tables Ia/Ib (R(6)≤160 is from Table Ib; see correction above), we obtain the following explicit finite
 bounds. **This is a compilation/corollary of cited bounds, not a new
 Ramsey bound**; its content is the explicit window table, which the
 July report (asymptotic form only) does not tabulate.

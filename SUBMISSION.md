@@ -1,5 +1,8 @@
 # Submission on Erdős #812 — explicit finite window bounds (PARTIAL)
 
+> **Correction / citation update (2026-12-26).** Corrections (submission gp38w9): n=1 lies outside the range of the lemma (the numbers themselves are correct), and R(6)≤160 comes from Table Ib (not Tables Ia/Ib (R(6)≤160 is from Table Ib; see correction above)). Wording below is corrected accordingly; the n=1 row must not be presented as covered by the lemma. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 **Claim.** With R(n)=r(n,n), Δ_n=R(n+1)−R(n): the transfer lemma
 R(n+h)−R(n) ≥ r(h+1,n+h)−1 (BEFS 1989; July 2026 working report)
 plus Radziszowski DS1 rev.18 (24 Apr 2026) lower bounds give
